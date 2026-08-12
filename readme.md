@@ -246,5 +246,5 @@ Health check endpoint — confirms the API is running.
 
 ## Author
 
-**Javeria (Jerry) Zahid**
-Computer Software Engineering Graduate — UET Mardan (2022–2026)
+**Javeria Zahid**
+Computer Software Engineer — UET Mardan (2022–2026)
